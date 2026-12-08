@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "puppeteer": "^19.6.3"
+    "puppeteer": "^19.11.1"
   },
   "name": "tweetfree",
   "description": "Twitter's API, reconstructed utilizing `puppeteer` for emulating user behavior, for free.",
